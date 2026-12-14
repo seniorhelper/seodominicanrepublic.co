@@ -5,7 +5,7 @@
   <!-- HOMEPAGE -->
   <url>
     <loc>https://seodominicanrepublic.com/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://seodominicanrepublic.com/" />
@@ -24,4 +24,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+<!-- NEW -->
+  <url>
+    <loc>https://seodominicanrepublic.com/hotel-seo-dominican-republic/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://seodominicanrepublic.com/ai-mode-dominican-republic-tourism/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://seodominicanrepublic.com/sell-dominican-property-to-foreigners-online/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+<!-- /NEW -->
 </urlset>
