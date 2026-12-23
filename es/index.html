@@ -86,7 +86,7 @@ figure.chart .srcline{font-size:13px;color:var(--soft);margin:8px 0 0;line-heigh
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--tint);font-weight:700}tr:last-child td{border-bottom:0}
-@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}}
+@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}td[data-label]::before{content:attr(data-label) ": ";font-weight:700;opacity:.72;font-size:.9em}}
 .note{font-size:14px;color:var(--soft)}
 .callout{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0}
 .qa{border-top:1px solid var(--line);padding-top:2px}
@@ -150,11 +150,11 @@ footer a{color:var(--soft)}
 </div>
 <h2>Un país, varios mercados</h2>
 <div class="tbl"><table><thead><tr><th>Dónde vendes</th><th>Quién te busca</th><th>Qué hay que hacer distinto</th></tr></thead><tbody>
-<tr><td>Punta Cana, Bávaro y La Romana</td><td>Viajeros de fuera y proveedores del turismo</td><td>Inglés primero, español para Colombia, Argentina y España</td></tr>
-<tr><td>Santiago y el Cibao</td><td>Clientes locales, comercio, salud e industria</td><td>Español, páginas por servicio y Perfil de Google por sucursal</td></tr>
-<tr><td>Samaná y Las Terrenas</td><td>Turistas, residentes europeos y compradores</td><td>Contenido por playa y temporada; prueba el francés</td></tr>
-<tr><td>Costa norte</td><td>Cruceristas, kitesurf y extranjeros residentes</td><td>Ver <a href="https://puertoplataseo.com/es/">marketing digital en Puerto Plata</a></td></tr>
-<tr><td>Gran Santo Domingo</td><td>Pacientes, familias y empresas</td><td>Ver <a href="https://santodomingoseo.com/es/">agencia SEO en Santo Domingo</a></td></tr></tbody></table></div>
+<tr><td>Punta Cana, Bávaro y La Romana</td><td data-label="Quién te busca">Viajeros de fuera y proveedores del turismo</td><td data-label="Qué hay que hacer distinto">Inglés primero, español para Colombia, Argentina y España</td></tr>
+<tr><td>Santiago y el Cibao</td><td data-label="Quién te busca">Clientes locales, comercio, salud e industria</td><td data-label="Qué hay que hacer distinto">Español, páginas por servicio y Perfil de Google por sucursal</td></tr>
+<tr><td>Samaná y Las Terrenas</td><td data-label="Quién te busca">Turistas, residentes europeos y compradores</td><td data-label="Qué hay que hacer distinto">Contenido por playa y temporada; prueba el francés</td></tr>
+<tr><td>Costa norte</td><td data-label="Quién te busca">Cruceristas, kitesurf y extranjeros residentes</td><td data-label="Qué hay que hacer distinto">Ver <a href="https://puertoplataseo.com/es/">marketing digital en Puerto Plata</a></td></tr>
+<tr><td>Gran Santo Domingo</td><td data-label="Quién te busca">Pacientes, familias y empresas</td><td data-label="Qué hay que hacer distinto">Ver <a href="https://santodomingoseo.com/es/">agencia SEO en Santo Domingo</a></td></tr></tbody></table></div>
 <p>El tamaño ayuda a decidir: el país recibió 11.6 millones de visitantes en 2025 (<a href="https://revistamercado.do/turismo/republica-dominicana-rompe-record-turistico-en-2025/" target="_blank" rel="noopener">Revista Mercado</a>) y tiene 284,438 mipymes registradas (<a href="https://www.dgii.gov.do/estadisticas/Boletin%20Mipymes/Boletin-MIPYMES-2025.pdf" target="_blank" rel="noopener">DGII, 2025</a>). Una estrategia para hoteles y otra para una distribuidora de Santiago no pueden ser la misma.</p>
 <figure class="ph"><img src="/images/dominican-republic-marketing-company-1600.webp" alt="Amanecer en una playa de la República Dominicana" width="1600" height="899" loading="lazy"></figure>
 <h2>¿Agencia, freelancer o alguien en tu equipo?</h2>
