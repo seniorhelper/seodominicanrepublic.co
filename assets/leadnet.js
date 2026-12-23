@@ -2,7 +2,7 @@
 (function () {
   var W = window, D = document, T0 = Date.now();
   function endpoint() { return ['https://clients', '.eyetoad.com', '/lead/', 'send.php'].join(''); }
-  var BAD = ['viagra','casino','crypto','bitcoin','payday','loan offer','seo services','backlink','link building','guest post','http://','https://','www.','.ru','.cn','click here','free money','best rates','make money','earn extra','telegram','whatsapp group'];
+  var BAD = ['viagra','casino','crypto','bitcoin','payday','loan offer','backlink','link building','guest post','http://','https://','.ru','.cn','click here','free money','best rates','make money','earn extra','telegram','whatsapp group'];
   function spam(s) { s = (s || '').toLowerCase(); return BAD.some(function (k) { return s.indexOf(k) > -1; }); }
   function auto(s) {
     s = s || '';

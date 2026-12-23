@@ -1,23 +1,27 @@
 # SEO Dominican Republic
 
-> SEO Dominican Republic (seodominicanrepublic.com) helps businesses in the Dominican Republic get found on Google, in Google Maps and in AI answers. The site is bilingual (English and Spanish via an on-page toggle). It covers tourism, real estate, hospitality and local service businesses across the country's provinces.
-
-## Pages
-- [Home](https://seodominicanrepublic.com/): SEO, AI search optimization (AIO), local SEO and Google Business Profile work for Dominican Republic businesses, with service areas by province and an FAQ
-- [¿Cuánto cuesta el SEO en República Dominicana?](https://seodominicanrepublic.com/cuanto-cuesta-el-seo-en-republica-dominicana/): precios publicados por agencias dominicanas en 2026, ITBIS y cómo comparar cotizaciones (español)
-- [How much does SEO cost in the Dominican Republic?](https://seodominicanrepublic.com/seo-cost-dominican-republic/): published 2026 SEO prices from Dominican agencies, ITBIS and how to compare quotes (English)
-- [Hotel SEO in the Dominican Republic](https://seodominicanrepublic.com/hotel-seo-dominican-republic/): how hotels, resorts and villas win direct bookings with Google Business Profile, bilingual pages and AI-ready answers, with 2026 Ministry of Tourism figures (English)
-- [Will Google AI Mode send tourists to your Dominican hotel or tour company?](https://seodominicanrepublic.com/ai-mode-dominican-republic-tourism/): what AI Overviews, AI Mode and ChatGPT cite for local businesses, with 2026 studies and a playbook (English)
-- [Selling Dominican property to foreign buyers online](https://seodominicanrepublic.com/sell-dominican-property-to-foreigners-online/): buyer questions, trust pages, CONFOTUR and 2026 tax change, bilingual SEO for developers and agents (English)
-- [Hotel SEO in the Dominican Republic](https://seodominicanrepublic.com/hotel-seo-dominican-republic/): how hotels, resorts and villas win direct bookings with Google Business Profile, bilingual pages and AI-ready answers, with 2026 Ministry of Tourism figures (English)
-- [Will Google AI Mode send tourists to your Dominican hotel or tour company?](https://seodominicanrepublic.com/ai-mode-dominican-republic-tourism/): what AI Overviews, AI Mode and ChatGPT cite for local businesses, with 2026 studies and a playbook (English)
-- [Selling Dominican property to foreign buyers online](https://seodominicanrepublic.com/sell-dominican-property-to-foreigners-online/): buyer questions, trust pages, CONFOTUR and 2026 tax change, bilingual SEO for developers and agents (English)
-
-## Related sites in the Dominican Republic
-- [Santo Domingo SEO](https://santodomingoseo.com/): Santo Domingo businesses
-- [Puerto Plata SEO](https://puertoplataseo.com/): Puerto Plata, Sosúa and Cabarete businesses
+> National guide and agency site for SEO in the Dominican Republic: hotels, tours, real estate and national brands, in English and Spanish, with sourced price guides.
 
 ## Key facts
-- Run by Eye To Ad Media, a digital marketing agency headquartered in Denver, Colorado, in business since 2012
+- Run by Eye To Ad Media, a digital marketing agency founded in 2012 and headquartered in Denver, Colorado
 - No ranking guarantees; clients own their domain, website, Google Business Profile and ad accounts
-- Contact: 1-800-481-8638 (toll-free), WhatsApp +1 720-249-6588, info@eyetoad.com, or the form at https://seodominicanrepublic.com/
+- We do not publish our own prices; quotes are written after a free audit
+- Updated December 2026
+
+## Pages
+- [SEO Dominican Republic (English)](https://seodominicanrepublic.com/): national hub for hotels, tours, developers and foreign-owned businesses
+- [Agencia de marketing digital en República Dominicana](https://seodominicanrepublic.com/es/): página principal en español para empresas que venden en todo el país
+- [How much does SEO cost in the Dominican Republic?](https://seodominicanrepublic.com/seo-cost-dominican-republic/): prices published by Dominican agencies, checked October 19, 2026, with ITBIS
+- [¿Cuánto cuesta el SEO en República Dominicana?](https://seodominicanrepublic.com/cuanto-cuesta-el-seo-en-republica-dominicana/): precios publicados por agencias, revisados el 19 de octubre de 2026
+- [Hotel SEO in the Dominican Republic](https://seodominicanrepublic.com/hotel-seo-dominican-republic/): direct bookings, languages and 2026 visitor figures
+- [AI Mode and Dominican tourism](https://seodominicanrepublic.com/ai-mode-dominican-republic-tourism/): what AI answers cite, with 2026 studies
+- [Selling Dominican property to foreign buyers](https://seodominicanrepublic.com/sell-dominican-property-to-foreigners-online/): buyer questions, trust pages and sources
+
+## Related sites
+- [Santo Domingo SEO](https://santodomingoseo.com/es/): local businesses in the capital
+- [Puerto Plata SEO](https://puertoplataseo.com/): north coast tourism
+
+## Contact
+- Phone (toll-free): 1-800-481-8638
+- WhatsApp: +1 720-249-6588
+- Form: https://seodominicanrepublic.com/es/#contact (Spanish) or https://seodominicanrepublic.com/ (English)
